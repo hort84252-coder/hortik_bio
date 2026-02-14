@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hort_ik Bio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="resources/banner.mp4" type="video/mp4">
+    </video>
+
+    <audio id="bg-music" loop>
+        <source src="resources/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="volume-container">
+        <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.4">
+        <button id="volume-btn">
+            <i class="fa-solid fa-volume-high"></i>
+        </button>
+    </div>
+
+    <div class="card">
+        <div class="avatar-container">
+            <img src="resources/avatar.png" alt="Avatar" class="avatar">
+        </div>
+        
+        <h1 class="nickname">hort_ik</h1>
+
+        <div class="buttons-wrapper">
+            <button id="main-btn" class="main-btn">
+                Увидеть соц. сети
+            </button>
+
+            <div id="socials-container" class="socials-container">
+                <button class="social-btn discord" onclick="copyToClipboard('hort_ik8', 'discord')" title="Скопировать ник">
+                    <i class="fa-brands fa-discord"></i>
+                </button>
+                
+                <a href="https://www.roblox.com/users/6127693648/profile" target="_blank" class="social-btn roblox">
+                    <img src="resources/roblox.png" alt="Roblox">
+                </a>
+                
+                <a href="https://steamcommunity.com/profiles/76561199163107215/" target="_blank" class="social-btn steam">
+                    <i class="fa-brands fa-steam"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <button id="about-btn" class="about-btn">О нас</button>
+
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            
+            <img src="resources/avatar2.png" alt="Dev Avatar" class="modal-avatar">
+            
+            <h2>clxwnless</h2>
+            <p>Хочешь такой же сайт?</p>
+            
+            <a href="https://t.me/overdosedclxwn" target="_blank" class="order-btn">
+                <i class="fa-brands fa-telegram"></i> Заказать личное био
+            </a>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-check"></i> Copied!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
